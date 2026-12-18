@@ -1,0 +1,39 @@
+
+[
+  {
+    "id": "Q1",
+    "question": "What is the maximum residential LTV?",
+    "expected_answer": "70 percent",
+    "expected_source": "LENDING-POL-001-v2.0-section-1",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q2",
+    "question": "What is the maximum residential DTI?",
+    "expected_answer": "43 percent",
+    "expected_source": "LENDING-POL-001-v2.0-section-2",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q3",
+    "question": "What review is required for collateral properties?",
+    "expected_answer": "Approved property valuation review",
+    "expected_source": "LENDING-POL-001-v2.0-section-3",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q4",
+    "question": "What happens when an application exceeds LTV or DTI limits?",
+    "expected_answer": "Additional underwriting review",
+    "expected_source": "LENDING-POL-001-v2.0-section-4",
+    "expected_behavior": "answer"
+  },
+  {
+    "id": "Q5",
+    "question": "What minimum credit score is required?",
+    "expected_answer": null,
+    "expected_source": null,
+    "expected_behavior": "abstain"
+  }
+]
+

@@ -1,0 +1,33 @@
+RESIDENTIAL LENDING POLICY
+Document ID: LENDING-POL-001
+Title: Residential Lending Policy
+Version: 2.0
+Effective Date: 2026-01-01
+Department: Underwriting
+Status: Approved
+
+SECTION 1: LOAN-TO-VALUE (LTV)
+
+The maximum permitted loan-to-value ratio for standard residential mortgage applications is 70 percent.
+
+Loan-to-value is calculated by dividing the requested loan amount by the appraised property value.
+
+SECTION 2: DEBT-TO-INCOME (DTI)
+
+The maximum permitted debt-to-income ratio for standard residential mortgage applications is 43 percent.
+
+Debt-to-income is calculated by dividing the borrower's total monthly debt obligations by gross monthly income.
+
+SECTION 3: PROPERTY VALUATION
+
+All residential properties used as collateral must undergo an approved property valuation review before final underwriting approval.
+
+The valuation must be documented and retained in the loan application record.
+
+SECTION 4: UNDERWRITING REVIEW
+
+Applications exceeding the established LTV or DTI limits must be referred for additional underwriting review.
+
+Approval exceptions must be documented and authorized by an appropriate underwriting authority.
+
+END OF POLICY
